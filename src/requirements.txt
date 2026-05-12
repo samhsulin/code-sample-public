@@ -1,0 +1,9 @@
+# List of required Stata packages in the format
+# name      [(opt.) version]    [(opt.) , from(source)]
+
+ftools      >= 2.49.1
+gtools      >= 1.10.1
+egenmore
+palettes    >= 1.2.7
+colrspace   >= 1.2.1
+labutil     >= 1.0.0

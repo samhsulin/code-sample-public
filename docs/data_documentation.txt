@@ -1,0 +1,25 @@
+data/raw/Helgerman_JMP_D3.csv: from https://tehelg.github.io/Helgerman_2025.pdf. "The Role of Federal Policy in Women’s Entry into Medicine" by Thomas Helgerman. Parsed into CSV using Claude.
+
+src/XX_ipums_extract.R: pulls Census samples from IPUMS
+
+data/raw/1960_puma_minipuma_components.xlsx: https://usa.ipums.org/usa/resources/volii/1960_puma_minipuma_components.xlsx, on https://usa.ipums.org/usa/volii/1960geotools.shtml. IPUMS USA.
+data/raw/ipums_usa_1970_county_group_composition.xls: https://usa.ipums.org/usa/resources/volii/ipums_usa_1970_county_group_composition.xls, on https://usa.ipums.org/usa/volii/t1970maps.shtml. IPUMS USA.
+data/raw/cg98stat.xls: https://usa.ipums.org/usa/resources/volii/cg98stat.xls, on https://usa.ipums.org/usa/volii/ctygrp.shtml. IPUMS USA.
+
+data/raw/cz_puma1960_cw_direct.dta: https://ekrose.github.io/files/cz_puma1960_cw_direct.dta, from https://ekrose.github.io/resources/. Evan K. Rose.
+
+data/raw/{cw_ctygrp1980_czone/cw_ctygrp1980_czone_corr.dta,cw_ctygrp1970_czone/cw_ctygrp1970_czone_corr.dta,cw_cty_czone/cw_cty_czone.dta}: https://ddorn.net/data/{cw_ctygrp1970_czone.zip,cw_ctygrp1980_czone.zip,cw_cty_czone.zip}, from https://ddorn.net/data.htm#Local%20Labor%20Market%20Geography. David Dorn.
+
+national_county.txt: from https://www2.census.gov/geo/docs/reference/codes/files/national_county.txt
+
+czlma903.xls: https://ers.usda.gov/sites/default/files/_laserfiche/DataFiles/48457/czlma903.xls?v=53176, from https://www.ers.usda.gov/data-products/commuting-zones-and-labor-market-areas
+
+jama_174_11_013-table.csv jama_210_8_025-table.csv jama_244_25_009-table.csv: enrollment tables from the corresponding JAMA Journal volume and issue, OCR'd and manually corrected (using Adobe Acrobat or ABBYY FineReader PDF), then converted to CSV format using Claude
+
+data/raw/physician-historical.dta: AMA Masterfile. Melanie Wasserman.
+
+data/raw/dhew_report/chi-62487225-*.pdf: 1971 DHEW Obligations to Medical Schools report, from https://hdl.handle.net/2027/chi.62487225.
+
+data/raw/dhew_report/report-p{67.68.69}-ocrmypdf.pdf: scans 67,68,69, from https://hdl.handle.net/2027/chi.62487225, forced redo of OCR using ocrmypdf, here implemented in src/XX_read_dhew_report.py
+
+data/raw/resident_in_state_by_state.csv: from https://doi.org/10.4300/JGME-D-20-00627.1. Parsed into CSV using Claude. Source is (possibly proprietary) ACGME data.
